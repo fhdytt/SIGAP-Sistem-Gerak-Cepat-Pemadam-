@@ -2,7 +2,7 @@
 
 **SIGAP** adalah Sistem Pendukung Keputusan (SPK) untuk penentuan rute tercepat dan paling optimal bagi unit pemadam kebakaran berbasis analisis jaringan jalan di wilayah **Provinsi DKI Jakarta**.
 
-![Tampilan Antarmuka SIGAP](assets\images\interface_Web.png)
+![Tampilan Antarmuka SIGAP](assets/images/interface_Web.png)
 
 ## Arsitektur Proyek
 
